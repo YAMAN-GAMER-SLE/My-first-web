@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Web</title>
+  <style>
+    /* Base reset */
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+
+    body {
+      background: #f9fafb;
+      color: #1f2937;
+      line-height: 1.6;
+      padding: 20px;
+    }
+
+    header {
+      background: linear-gradient(135deg, #4CAF50, #2e7d32);
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    main, section {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+
+    h1, h2 { margin-bottom: 12px; color: #111827; }
+    p, li { margin-bottom: 10px; }
+    ul { padding-left: 20px; }
+
+    /* Responsive video wrapper */
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9; /* keeps proper ratio */
+      margin-bottom: 15px;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #000;
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* Social links */
+    .social-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 10px;
+      padding: 0;
+      list-style: none;
+    }
+    .social-list a {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: #f3f4f6;
+      color: #1f2937;
+      text-decoration: none;
+      font-weight: 500;
+      transition: all .2s ease;
+    }
+    .social-list a:hover {
+      background: #4CAF50;
+      color: #fff;
+      transform: translateY(-2px);
+    }
+
+    footer {
+      text-align: center;
+      padding: 12px;
+      background: #111827;
+      color: #fff;
+      border-radius: 8px;
+      margin-top: 20px;
+    }
+
+    /* Responsive tweaks */
+    @media (max-width: 600px) {
+      body { padding: 10px; }
+      .social-list { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to my web</h1>
+  </header>
+
+  <main>
+    <h2>This is My first web page</h2>
+    <ul>
+      <li>The web anything</li>
+    </ul>
+  </main>
+
+  <section>
+    <h2>About Me</h2>
+    <p>Hello! My name is Yaman. I am excited to share my first web page with you.</p>
+  </section>
+
+  <section>
+    <h2>My Hobbies</h2>
+    <p>I enjoy programming, reading books, and exploring new technologies.</p>
+  </section>
+
+  <section>
+    <h2>My Video</h2>
+    <div class="video-wrapper">
+      <iframe src="https://www.youtube.com/embed/rpNpLKLuOX0?start=7" allowfullscreen></iframe>
+    </div>
+    <div class="video-wrapper" style="aspect-ratio:4/5;">
+      <iframe src="https://www.instagram.com/p/DRcKyfcCPU8/embed" scrolling="no" allowtransparency="true"></iframe>
+    </div>
+  </section>
+
+  <section>
+    <h2>Social Links</h2>
+    <ul class="social-list">
+      <li><a href="https://www.instagram.com/yaman.gamer.sle/" target="_blank">📸 Instagram</a></li>
+      <li><a href="https://www.youtube.com/@YAMANGAMERSLE" target="_blank">▶️ YouTube</a></li>
+      <li><a href="https://github.com/YAMAN-GAMER-SLE" target="_blank">🐙 GitHub</a></li>
+      <li><a href="https://yaman-gamer-sle.itch.io" target="_blank">🎮 Itch.io</a></li>
+      <li><a href="https://kick.com/yamangamersle" target="_blank">🟩 Kick</a></li>
+      <li><a href="https://www.snapchat.com/@ymnmlhwy25?sender_web_id=fe5eb3d8-f701-4545-9050-4d6cf5e2c857&device_type=desktop&is_copy_url=true" target="_blank">👻 Snapchat</a></li>
+    </ul>
+  </section>
+
+  <footer>&copy; 2025–2026 حقوق الطبع والنشر</footer>
+</body>
+</html>
